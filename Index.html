@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Granja PRO</title>
+
+<style>
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #c8facc;
+}
+button {
+  padding: 10px;
+  margin: 5px;
+  font-size: 16px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🌱 Granja PRO</h1>
+
+<p>💰 Puntos: <span id="coins">0</span></p>
+
+<button onclick="ganar()">Ganar puntos</button>
+
+<script>
+let puntos = 0;
+
+function ganar() {
+  puntos += 10;
+  document.getElementById("coins").innerText = puntos;
+}
+</script>
+
+</body>
+</html>
